@@ -138,7 +138,7 @@ author:
       # url: "https://github.com/"
     - label: "CV"
       icon: "fas fa-fw fa-file-pdf"
-      url: "/assets/HanhLinhTran_CV.pdf"
+      url: "/assets/HanhLinhTran_CV_Dec2026.pdf"
 
 # Disable footer completely
 footer: false
